@@ -1,0 +1,28 @@
+/* src/index.css */
+
+/* Clase para scrollbar minimalista estilo móvil */
+.scrollbar-minimal {
+    scrollbar-width: thin; /* Firefox */
+    scrollbar-color: #475569 transparent; /* Firefox: Thumb Track */
+}
+
+/* Webkit (Chrome, Edge, Safari) */
+.scrollbar-minimal::-webkit-scrollbar {
+    width: 6px; /* Ancho vertical */
+    height: 6px; /* Alto horizontal */
+}
+
+.scrollbar-minimal::-webkit-scrollbar-track {
+    background: transparent; /* Fondo transparente */
+}
+
+.scrollbar-minimal::-webkit-scrollbar-thumb {
+    background-color: #334155; /* Color de la barra (slate-700) */
+    border-radius: 20px; /* Borde redondo */
+    border: 2px solid transparent; /* Truco para hacerla parecer más delgada */
+    background-clip: content-box;
+}
+
+.scrollbar-minimal::-webkit-scrollbar-thumb:hover {
+    background-color: #475569; /* Un poco más claro al pasar el mouse */
+}

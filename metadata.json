@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Bingo Multiplayer",
+  "description": "A real-time Multiplayer Bingo application using BroadcastChannel for tab-to-tab communication (simulating WebSockets) and Gemini for AI commentary.",
+  "requestFramePermissions": []
+}
